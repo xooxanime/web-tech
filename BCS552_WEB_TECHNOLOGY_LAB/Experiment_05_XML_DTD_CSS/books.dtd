@@ -1,0 +1,14 @@
+<!ELEMENT bookstore (heading, book+)>
+<!ELEMENT heading (#PCDATA)>
+<!ELEMENT book (title, author, publisher, edition, price, pages)>
+<!ATTLIST book
+    id ID #REQUIRED
+    category CDATA #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT publisher (#PCDATA)>
+<!ELEMENT edition (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ATTLIST price
+    currency CDATA #REQUIRED>
+<!ELEMENT pages (#PCDATA)>

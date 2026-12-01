@@ -1,0 +1,100 @@
+bookstore {
+    display: block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    padding: 30px;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+heading {
+    display: block;
+    font-size: 26px;
+    font-weight: bold;
+    color: #1e3a8a;
+    text-align: center;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #3b82f6;
+}
+
+book {
+    display: block;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-left: 6px solid #2563eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+title {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+author {
+    display: block;
+    font-size: 15px;
+    color: #475569;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+author::before {
+    content: "Author: ";
+    font-weight: 600;
+    font-style: normal;
+    color: #334155;
+}
+
+publisher {
+    display: inline-block;
+    font-size: 14px;
+    color: #64748b;
+    margin-right: 15px;
+}
+publisher::before {
+    content: "Publisher: ";
+    font-weight: 600;
+    color: #334155;
+}
+
+edition {
+    display: inline-block;
+    font-size: 14px;
+    color: #64748b;
+    margin-right: 15px;
+}
+edition::before {
+    content: "Edition: ";
+    font-weight: 600;
+    color: #334155;
+}
+
+price {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #059669;
+    margin-top: 10px;
+}
+price::before {
+    content: "Price: ";
+    color: #334155;
+    font-weight: normal;
+}
+
+pages {
+    display: block;
+    font-size: 13px;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+pages::before {
+    content: "Pages: ";
+    font-weight: 600;
+}

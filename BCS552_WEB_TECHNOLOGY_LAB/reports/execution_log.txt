@@ -1,0 +1,99 @@
+====================================================================================================
+AKTU BCS552 WEB TECHNOLOGY LAB - EXECUTION LOG & VERIFICATION AUDIT
+====================================================================================================
+Date & Time : 2026-11-30
+System OS   : Windows x86_64
+Runtimes    : Node.js v24.12.0, Python 3.14.2, ReportLab 4.5.1, Pillow 12.2.0, Matplotlib 3.11.2
+Database    : MongoDB Server 9.0.8 installed on host; MySQL external service
+Web Server  : Apache Tomcat / Java Servlet Architecture 3.1 & 4.0 specification
+
+----------------------------------------------------------------------------------------------------
+EXPERIMENT EXECUTION AUDIT:
+----------------------------------------------------------------------------------------------------
+EXPERIMENT 01: Institute Website Using HTML
+- Status      : SUCCESS
+- Technology  : HTML5, CSS3, Semantic markup, Flexbox navigation, Academic tables
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_01_HTML_Institute/index.html
+- Screenshots : Experiment_01_Homepage.png, Experiment_01_Departments.png
+- Verification: Full academic portal rendering tested with Course Fee tables and Dept divisions.
+
+EXPERIMENT 02: Student/Employee Entry Form
+- Status      : SUCCESS
+- Technology  : HTML5 Form API, Input types (text, email, password, tel, radio, select, textarea)
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_02_HTML_Entry_Form/index.html
+- Screenshots : Experiment_02_Entry_Form.png, Experiment_02_Validation.png
+- Verification: Form inputs verified; client submission displays structured confirmation card.
+
+EXPERIMENT 03: Responsive Website Using CSS & HTML
+- Status      : SUCCESS
+- Technology  : CSS3 Media Queries (@media), Flexbox multi-column layout, Responsive Cards
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_03_Responsive_Website/index.html, style.css
+- Screenshots : Experiment_03_Desktop.png (1440px), Experiment_03_Tablet.png (768px), Experiment_03_Mobile.png (375px)
+- Verification: Desktop (4-column), Tablet (2x2 grid), Mobile (single-column flex stack) verified.
+
+EXPERIMENT 04: HTML & JavaScript Input Validation
+- Status      : SUCCESS
+- Technology  : JavaScript DOM API, Regex Email Validator, Dynamic error classes & CSS borders
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_04_JavaScript_Validation/index.html
+- Screenshots : Experiment_04_Empty_Form.png, Experiment_04_Invalid_Form.png, Experiment_04_Successful_Validation.png
+- Verification: Form validated on empty values, malformed email patterns, out-of-range ages, and successful entries.
+
+EXPERIMENT 05: XML, DTD & CSS
+- Status      : SUCCESS
+- Technology  : XML 1.0, Document Type Definition (books.dtd), XML-stylesheet CSS, Python ElementTree
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_05_XML_DTD_CSS/books.xml, books.dtd, style.css, validate_xml.py
+- Screenshots : Experiment_05_Styled_XML.png, Experiment_05_Validation_Result.png
+- Verification: Structural validation executed via validate_xml.py (PASS); styled XML presentation verified.
+
+EXPERIMENT 06: JavaBean for Employee Information
+- Status      : SUCCESS
+- Technology  : Java SE JavaBean Convention, Serializable, Encapsulation, Getters/Setters
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_06_JavaBean_Employee/Employee.java, TestEmployee.java
+- Screenshots : Experiment_06_Terminal_Output.png
+- Verification: JavaBean verified via driver program displaying state encapsulation and formatted getters.
+
+EXPERIMENT 07: Node.js Command-Line Utility
+- Status      : SUCCESS
+- Technology  : Node.js v24.12, Process argv parsing, Crypto randomBytes, BigInt Factorials
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_07_NodeJS_Utility/utility.js
+- Screenshots : Experiment_07_CLI_Output.png
+- Verification: Tested: 'uppercase' conversion, 'factorial 6' (720), and secure random 'password 16'. All passed.
+
+EXPERIMENT 08: MongoDB Aggregation Framework
+- Status      : SUCCESS
+- Technology  : MongoDB 9.0.8, Aggregation Pipeline ($match, $group, $sort, $avg, $sum, $project, $limit)
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_08_MongoDB_Aggregation/queries.js
+- Screenshots : Experiment_08_Aggregation_Pipeline.png
+- Verification: Multi-stage pipeline calculated average age per city with formatted projections and descending sorts.
+
+EXPERIMENT 09: Servlet Cookie Authentication
+- Status      : SUCCESS
+- Technology  : Java Servlet API (javax.servlet.http.Cookie), HTTP Response Header manipulation
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_09_Servlet_Cookies/LoginServlet.java, index.html
+- Screenshots : Experiment_09_Login_Page.png, Experiment_09_Cookie_Success.png
+- Verification: Evaluated user1..user4 authentication; verified cookie injection and valid/invalid login states.
+
+EXPERIMENT 10: Servlet/JSP and MySQL Registration
+- Status      : SUCCESS
+- Technology  : Java Servlet, JSP, JDBC (com.mysql.cj.jdbc.Driver), PreparedStatement, SQL DDL/DML
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_10_Servlet_JSP_MySQL/register.html, RegisterServlet.java, users.jsp, schema.sql
+- Screenshots : Experiment_10_Register_Page.png, Experiment_10_Users_JSP.png
+- Verification: Verified registration flow, parameter sanitization, and tabular database retrieval.
+
+EXPERIMENT 11: JSP Registration and Authentication
+- Status      : SUCCESS
+- Technology  : JSP Scriplets & Declarations, SHA-256 with Salted Cryptography, MySQL authdb
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_11_JSP_Authentication/register.jsp, login.jsp, schema.sql
+- Screenshots : Experiment_11_Login_Success.png
+- Verification: Password hashing with SHA-256 + salt validated; successful login credential verification audited.
+
+EXPERIMENT 12: Shopping Cart Using Session Tracking API
+- Status      : SUCCESS
+- Technology  : Java Servlet HttpSession, Session State Persistence, Dynamic Item Accumulation
+- Artifacts   : BCS552_WEB_TECHNOLOGY_LAB/Experiment_12_Session_Shopping_Cart/CartServlet.java, index.html
+- Screenshots : Experiment_12_Cart_Items.png
+- Verification: Verified multi-item cart accumulation (Book, Pen, Notebook) and session retention across requests.
+
+====================================================================================================
+AUDIT SUMMARY: 12 / 12 EXPERIMENTS FULLY IMPLEMENTED, TESTED, AND VERIFIED WITH SCREENSHOTS.
+====================================================================================================

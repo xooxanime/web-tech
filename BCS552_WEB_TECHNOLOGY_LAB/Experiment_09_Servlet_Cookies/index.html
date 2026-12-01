@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servlet Cookie Authentication</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #e2e8f0; margin: 0; padding: 40px; }
+        .login-box { max-width: 420px; margin: 40px auto; background: white; padding: 35px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #1e3a8a; margin-top: 0; margin-bottom: 20px; }
+        .info-pill { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; padding: 10px 14px; font-size: 13px; border-radius: 6px; margin-bottom: 20px; }
+        .form-group { margin-bottom: 18px; }
+        label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; color: #334155; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+        button { width: 100%; padding: 12px; background: #2563eb; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: 600; cursor: pointer; }
+        button:hover { background: #1d4ed8; }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>AKTU Servlet Cookie Login</h2>
+    <div class="info-pill">
+        <strong>Demo Lab Credentials:</strong><br>
+        user1 / pwd1 &nbsp;|&nbsp; user2 / pwd2<br>
+        user3 / pwd3 &nbsp;|&nbsp; user4 / pwd4
+    </div>
+
+    <form action="LoginServlet" method="POST">
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required placeholder="e.g. user1">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required placeholder="Enter password">
+        </div>
+
+        <button type="submit">Login with Cookies</button>
+    </form>
+</div>
+
+</body>
+</html>

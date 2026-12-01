@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<!DOCTYPE bookstore SYSTEM "books.dtd">
+<bookstore>
+    <heading>AKTU Departmental Library &amp; Book Catalogue</heading>
+    <book id="B101" category="Web Technology">
+        <title>Web Technologies: HTML, CSS, JavaScript, PHP</title>
+        <author>Uttam K. Roy</author>
+        <publisher>Oxford University Press</publisher>
+        <edition>2nd Edition</edition>
+        <price currency="INR">695</price>
+        <pages>780</pages>
+    </book>
+    <book id="B102" category="Java Enterprise">
+        <title>Java: The Complete Reference</title>
+        <author>Herbert Schildt</author>
+        <publisher>McGraw-Hill Education</publisher>
+        <edition>11th Edition</edition>
+        <price currency="INR">850</price>
+        <pages>1248</pages>
+    </book>
+    <book id="B103" category="Database Systems">
+        <title>Database System Concepts</title>
+        <author>Abraham Silberschatz, Henry F. Korth</author>
+        <publisher>McGraw-Hill</publisher>
+        <edition>7th Edition</edition>
+        <price currency="INR">920</price>
+        <pages>1376</pages>
+    </book>
+    <book id="B104" category="Cloud &amp; NoSQL">
+        <title>MongoDB: The Definitive Guide</title>
+        <author>Shannon Bradshaw, Kristina Chodorow</author>
+        <publisher>O'Reilly Media</publisher>
+        <edition>3rd Edition</edition>
+        <price currency="INR">1150</price>
+        <pages>514</pages>
+    </book>
+</bookstore>
